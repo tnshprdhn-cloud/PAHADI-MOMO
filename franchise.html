@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Franchise Enquiry | Pahadi Momo</title>
+  <meta
+    name="description"
+    content="Enquire about opening a Pahadi Momo stall in your neighbourhood."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,800;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body class="franchise-only">
+  <header class="site-header scrolled" id="site-header">
+    <div class="container header-inner">
+      <a href="./index.html" class="brand" aria-label="Pahadi Momo Home">
+        <img
+          src="./assets/pahadi-logo.png"
+          alt="Pahadi Momo Logo"
+          class="brand-logo"
+        />
+        <span class="brand-name">Pahadi Momo</span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Primary Navigation">
+        <a href="./index.html#home" class="nav-link">Home</a>
+        <a href="./index.html#about" class="nav-link">About Us</a>
+        <a href="./index.html#menu" class="nav-link">Menu</a>
+        <a href="./index.html#gallery" class="nav-link">Gallery</a>
+        <a href="./index.html#locations" class="nav-link">Locations</a>
+        <a href="./franchise.html" class="nav-link is-active">Franchise</a>
+      </nav>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+
+    <div class="prayer-flags-garland" aria-hidden="true">
+      <div class="prayer-cord"></div>
+      <div class="prayer-flags-row">
+        <span class="pflag pflag-blue"></span>
+        <span class="pflag pflag-white"></span>
+        <span class="pflag pflag-red"></span>
+        <span class="pflag pflag-green"></span>
+        <span class="pflag pflag-yellow"></span>
+        <span class="pflag pflag-blue"></span>
+        <span class="pflag pflag-white"></span>
+        <span class="pflag pflag-red"></span>
+        <span class="pflag pflag-green"></span>
+        <span class="pflag pflag-yellow"></span>
+        <span class="pflag pflag-blue"></span>
+        <span class="pflag pflag-white"></span>
+        <span class="pflag pflag-red"></span>
+        <span class="pflag pflag-green"></span>
+        <span class="pflag pflag-yellow"></span>
+        <span class="pflag pflag-blue"></span>
+        <span class="pflag pflag-white"></span>
+        <span class="pflag pflag-red"></span>
+        <span class="pflag pflag-green"></span>
+        <span class="pflag pflag-yellow"></span>
+      </div>
+    </div>
+  </header>
+
+  <main class="franchise-page-main">
+    <section class="section">
+      <div class="container">
+        <div class="franchise-grid">
+          <div class="franchise-pitch">
+            <span class="eyebrow">Franchise Inquiry</span>
+            <h1>Bring Pahadi Momo to Your Neighbourhood</h1>
+            <p>
+              With four thriving outlets across Bhubaneswar and Cuttack and 25,000+ plates of Magic Mushroom sold, we’re expanding with passionate partners. Interested in opening a Pahadi Momo stall? Share your details below.
+            </p>
+          </div>
+
+          <div class="enquiry-card">
+            <h2>Franchise Enquiry</h2>
+            <p class="enquiry-sub">
+              Share your city and contact details to enquire about opening a Pahadi Momo stall.
+            </p>
+
+            <form class="enquiry-form" data-franchise-form>
+              <div class="form-field">
+                <label for="page-fullName">Full Name</label>
+                <input
+                  type="text"
+                  id="page-fullName"
+                  name="fullName"
+                  placeholder="Enter your full name"
+                  required
+                />
+              </div>
+
+              <div class="form-field">
+                <label for="page-phone">Phone Number</label>
+                <input
+                  type="tel"
+                  id="page-phone"
+                  name="phone"
+                  placeholder="+91 98XXX XXXXX"
+                  required
+                />
+              </div>
+
+              <div class="form-field">
+                <label for="page-city">Preferred City</label>
+                <input
+                  type="text"
+                  id="page-city"
+                  name="preferredCity"
+                  placeholder="e.g., Bhubaneswar, Cuttack, Puri, Rourkela"
+                  required
+                />
+              </div>
+
+              <div class="form-field">
+                <label for="page-space">Space Availability</label>
+                <select id="page-space" name="spaceAvailability" required>
+                  <option value="" disabled selected>Select space availability</option>
+                  <option value="Yes, I already have a shop or stall spot">
+                    Yes, I already have a shop or stall spot
+                  </option>
+                  <option value="Shortlisted a few spots in my city">
+                    Shortlisted a few spots in my city
+                  </option>
+                  <option value="No, I need help finding a location">
+                    No, I need help finding a location
+                  </option>
+                </select>
+              </div>
+
+              <div class="form-field">
+                <label for="page-message">Message</label>
+                <textarea
+                  id="page-message"
+                  name="message"
+                  rows="4"
+                  placeholder="Share your preferred locality, business background, or any questions..."
+                ></textarea>
+              </div>
+
+              <div class="enquiry-actions">
+                <button type="submit" class="btn btn-amber">Send Enquiry</button>
+              </div>
+
+              <p class="form-feedback" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-bottom">
+      <p>© <span id="current-year"></span> Pahadi Momo. Authentic Pahadi Style Steam Momo.</p>
+      <a
+        href="https://www.instagram.com/pahadimomo_official?dmpr=MTgyaXdqenJyaW51ZA=="
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        @pahadimomo_official ↗
+      </a>
+    </div>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>
