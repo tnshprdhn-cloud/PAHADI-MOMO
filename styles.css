@@ -1,13 +1,13 @@
 /* =========================================================
-   Pahadi Momo — Himalayan Evening Glow UI
+   Pahadi Momo — Himalayan Dusk & Warm Cabin Glow UI
    ========================================================= */
 :root {
-  --bg-primary: #120d0a;
-  --bg-alt: #19120d;
-  --bg-card: #221811;
-  --bg-input: #110c09;
+  --bg-primary: #0b1015;
+  --bg-alt: #10171f;
+  --bg-card: #1d1611;
+  --bg-input: #100d0b;
 
-  --border: #3a291b;
+  --border: #3a2d20;
   --border-hover: #7a5631;
 
   --text-main: #faf3e8;
@@ -63,25 +63,22 @@ body {
   overflow-x: clip;
 }
 
-/* Fixed Pahadi Himalayan Hills, Deodar Pines & Evening Mist Backdrop */
+/* Cool Dusk Himalayan Hillside + Diagonal Tibetan Prayer Flags + Warm A-Frame Cabin Glow */
 body::before {
   content: "";
   position: fixed;
   inset: 0;
   z-index: 0;
   pointer-events: none;
-  background-color: var(--bg-primary);
+  background-color: #0b1015;
   background-image:
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 420' preserveAspectRatio='none'%3E%3Cpath fill='%23241912' fill-opacity='0.58' d='M0,240 L110,165 L210,205 L340,105 L470,185 L620,85 L760,170 L910,75 L1060,165 L1210,110 L1340,175 L1440,140 L1440,420 L0,420 Z'/%3E%3Cpath fill='%231b130e' fill-opacity='0.88' d='M0,285 L160,210 L290,255 L450,175 L610,245 L790,160 L960,235 L1140,180 L1310,240 L1440,205 L1440,420 L0,420 Z'/%3E%3Cg fill='%23140e0a' fill-opacity='0.96'%3E%3Cpath d='M30,340 L45,275 L60,340 Z M26,355 L45,305 L64,355 Z M68,338 L88,248 L108,338 Z M63,355 L88,285 L113,355 Z M115,345 L132,282 L149,345 Z M156,352 L170,304 L184,352 Z M1255,348 L1270,295 L1285,348 Z M1292,342 L1312,262 L1332,342 Z M1287,358 L1312,292 L1337,358 Z M1344,338 L1365,244 L1386,338 Z M1339,356 L1365,282 L1391,356 Z M1396,348 L1412,286 L1428,348 Z'/%3E%3C/g%3E%3Cpath fill='%23100b08' fill-opacity='0.98' d='M0,350 Q260,315 540,345 T1080,332 T1440,348 L1440,420 L0,420 Z'/%3E%3C/svg%3E"),
-    linear-gradient(180deg, transparent 52%, rgba(244, 182, 63, 0.045) 75%, rgba(18, 13, 10, 0.25) 100%),
-    radial-gradient(circle at 14% 10%, rgba(244, 182, 63, 0.09), transparent 38%),
-    radial-gradient(circle at 82% 12%, rgba(46, 107, 176, 0.06), transparent 36%),
-    radial-gradient(circle at 86% 36%, rgba(201, 59, 50, 0.065), transparent 40%),
-    radial-gradient(circle at 18% 82%, rgba(45, 122, 77, 0.055), transparent 42%),
-    radial-gradient(circle at 50% 76%, rgba(244, 182, 63, 0.08), transparent 48%);
+    radial-gradient(circle at 73% 70%, rgba(255, 174, 43, 0.16), transparent 36%),
+    radial-gradient(circle at 18% 18%, rgba(46, 107, 176, 0.10), transparent 42%),
+    linear-gradient(180deg, rgba(8, 12, 17, 0.55) 0%, rgba(11, 16, 21, 0.35) 55%, rgba(8, 11, 15, 0.72) 100%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 800' preserveAspectRatio='xMidYMax slice'%3E%3Cpath fill='%23131b23' d='M0,120 L260,70 L560,155 L890,95 L1210,55 L1440,105 L1440,800 L0,800 Z'/%3E%3Cpath fill='%2319242e' fill-opacity='0.92' d='M0,255 L210,205 L470,275 L760,210 L1080,170 L1320,225 L1440,195 L1440,800 L0,800 Z'/%3E%3Cpath fill='%23212f3b' fill-opacity='0.75' d='M0,395 Q340,340 700,400 T1440,375 L1440,800 L0,800 Z'/%3E%3Cpath fill='none' stroke='%232e3f4d' stroke-opacity='0.45' stroke-width='2' d='M0,455 Q360,425 740,465 T1440,445 M0,540 Q420,510 860,545 T1440,525'/%3E%3Ccircle cx='1065' cy='555' r='180' fill='%23ff9e1b' fill-opacity='0.14'/%3E%3Ccircle cx='1065' cy='555' r='95' fill='%23ffd166' fill-opacity='0.18'/%3E%3Cpath fill='%231d2832' d='M905,575 L1020,458 L1095,465 L985,585 Z'/%3E%3Cpath fill='%232a3845' d='M985,585 L1068,452 L1152,585 Z'/%3E%3Cpath fill='%23b56712' fill-opacity='0.88' d='M1006,580 L1068,475 L1130,580 Z'/%3E%3Cpath fill='%23ffcf5c' fill-opacity='0.92' d='M1026,578 L1068,496 L1110,578 Z'/%3E%3Cpath fill='%2347280d' d='M1048,580 L1048,532 L1088,532 L1088,580 Z'/%3E%3Cpath fill='none' stroke='%23ffe38f' stroke-width='4' stroke-linecap='round' d='M1022,566 L1068,480 L1114,566'/%3E%3Cpath fill='none' stroke='%233d4b57' stroke-width='1.8' opacity='0.75' d='M0,185 Q720,360 1440,455'/%3E%3Cg opacity='0.58'%3E%3Cpolygon points='62,201 86,204 84,227 60,224' fill='%232e6bb0'/%3E%3Cpolygon points='134,218 158,221 156,244 132,241' fill='%23e6e2d8'/%3E%3Cpolygon points='206,234 230,237 228,260 204,257' fill='%23c93b32'/%3E%3Cpolygon points='278,250 302,253 300,276 276,273' fill='%232d7a4d'/%3E%3Cpolygon points='350,266 374,269 372,292 348,289' fill='%23f3b33d'/%3E%3Cpolygon points='422,281 446,284 444,307 420,304' fill='%232e6bb0'/%3E%3Cpolygon points='494,296 518,299 516,322 492,319' fill='%23e6e2d8'/%3E%3Cpolygon points='566,310 590,313 588,336 564,333' fill='%23c93b32'/%3E%3Cpolygon points='638,324 662,327 660,350 636,347' fill='%232d7a4d'/%3E%3Cpolygon points='710,338 734,341 732,364 708,361' fill='%23f3b33d'/%3E%3Cpolygon points='782,351 806,354 804,377 780,374' fill='%232e6bb0'/%3E%3Cpolygon points='854,364 878,367 876,390 852,387' fill='%23e6e2d8'/%3E%3Cpolygon points='926,377 950,380 948,403 924,400' fill='%23c93b32'/%3E%3Cpolygon points='998,389 1022,392 1020,415 996,412' fill='%232d7a4d'/%3E%3Cpolygon points='1070,401 1094,404 1092,427 1068,424' fill='%23f3b33d'/%3E%3Cpolygon points='1142,412 1166,415 1164,438 1140,435' fill='%232e6bb0'/%3E%3Cpolygon points='1214,423 1238,426 1236,449 1212,446' fill='%23e6e2d8'/%3E%3Cpolygon points='1286,433 1310,436 1308,459 1284,456' fill='%23c93b32'/%3E%3Cpolygon points='1358,443 1382,446 1380,469 1356,466' fill='%232d7a4d'/%3E%3C/g%3E%3Cpath fill='none' stroke='%233d4b57' stroke-width='1.5' opacity='0.65' d='M0,255 Q720,400 1440,395'/%3E%3Cg opacity='0.48'%3E%3Cpolygon points='62,267 84,269 82,290 60,288' fill='%23f3b33d'/%3E%3Cpolygon points='206,293 228,295 226,316 204,314' fill='%232e6bb0'/%3E%3Cpolygon points='350,316 372,318 370,339 348,337' fill='%23e6e2d8'/%3E%3Cpolygon points='494,336 516,338 514,359 492,357' fill='%23c93b32'/%3E%3Cpolygon points='638,353 660,355 658,376 636,374' fill='%232d7a4d'/%3E%3Cpolygon points='782,367 804,369 802,390 780,388' fill='%23f3b33d'/%3E%3Cpolygon points='926,378 948,380 946,401 924,399' fill='%232e6bb0'/%3E%3Cpolygon points='1070,386 1092,388 1090,409 1068,407' fill='%23e6e2d8'/%3E%3Cpolygon points='1214,391 1236,393 1234,414 1212,412' fill='%23c93b32'/%3E%3Cpolygon points='1358,393 1380,395 1378,416 1356,414' fill='%232d7a4d'/%3E%3C/g%3E%3Cpath fill='%2310161d' d='M0,625 Q360,595 720,620 T1440,605 L1440,800 L0,800 Z'/%3E%3Cpath fill='none' stroke='%23474036' stroke-opacity='0.5' stroke-width='3' d='M0,632 L1440,618 M0,652 L1440,638'/%3E%3Cpath fill='%230a0f14' d='M0,690 Q420,665 840,688 T1440,678 L1440,800 L0,800 Z'/%3E%3C/svg%3E");
   background-repeat: no-repeat;
-  background-position: bottom center, center, center, center, center, center, center;
-  background-size: 100% clamp(250px, 38vh, 410px), cover, cover, cover, cover, cover, cover;
+  background-position: center, center, center, center bottom;
+  background-size: cover, cover, cover, cover;
 }
 
 main,
@@ -114,7 +111,7 @@ p {
 }
 
 section[id] {
-  scroll-margin-top: 106px;
+  scroll-margin-top: 120px;
 }
 
 .container {
@@ -130,7 +127,7 @@ section[id] {
 }
 
 .section-alt {
-  background: linear-gradient(180deg, rgba(28, 20, 14, 0.56), rgba(18, 13, 10, 0.72));
+  background: linear-gradient(180deg, rgba(14, 20, 27, 0.46), rgba(10, 15, 20, 0.60));
   border-block: 1px solid rgba(244, 182, 63, 0.14);
 }
 
@@ -238,10 +235,10 @@ section[id] {
   position: absolute;
   inset: 0;
   z-index: -1;
-  background-color: rgba(18, 13, 10, 0.92);
+  background-color: rgba(11, 16, 21, 0.88);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
-  border-bottom: 1px solid rgba(244, 182, 63, 0.14);
+  border-bottom: 1px solid rgba(244, 182, 63, 0.16);
 }
 
 .site-header.scrolled {
@@ -267,27 +264,30 @@ section[id] {
   align-items: center;
   justify-content: space-between;
   gap: 1rem;
-  min-height: 68px;
+  min-height: 84px;
+  padding-block: 0.45rem;
 }
 
 .brand {
   display: inline-flex;
   align-items: center;
-  gap: 0.7rem;
+  gap: 0.85rem;
 }
 
 .brand-logo {
-  width: 42px;
-  height: 42px;
+  width: 64px;
+  height: 64px;
   border-radius: 50%;
   object-fit: cover;
   background-color: #ffffff;
-  border: 2px solid rgba(244, 182, 63, 0.5);
+  border: 2px solid rgba(244, 182, 63, 0.6);
+  box-shadow: 0 4px 18px rgba(244, 182, 63, 0.22);
+  flex-shrink: 0;
 }
 
 .brand-name {
   font-family: var(--font-serif);
-  font-size: 1.35rem;
+  font-size: 1.5rem;
   font-weight: 800;
   letter-spacing: -0.01em;
   color: var(--text-main);
@@ -443,7 +443,7 @@ section[id] {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  opacity: 0.24;
+  opacity: 0.22;
   filter: saturate(0.9) contrast(1.06);
   transform: scale(1.03);
 }
@@ -452,10 +452,10 @@ section[id] {
   position: absolute;
   inset: 0;
   background:
-    radial-gradient(circle at 75% 32%, rgba(244, 182, 63, 0.18), transparent 52%),
+    radial-gradient(circle at 75% 32%, rgba(244, 182, 63, 0.20), transparent 52%),
     radial-gradient(circle at 22% 18%, rgba(244, 182, 63, 0.12), transparent 45%),
-    linear-gradient(95deg, rgba(18, 13, 10, 0.92) 0%, rgba(18, 13, 10, 0.80) 52%, rgba(18, 13, 10, 0.60) 100%),
-    linear-gradient(to top, rgba(18, 13, 10, 0.82) 0%, transparent 28%);
+    linear-gradient(95deg, rgba(11, 16, 21, 0.88) 0%, rgba(11, 16, 21, 0.72) 52%, rgba(11, 16, 21, 0.45) 100%),
+    linear-gradient(to top, rgba(11, 16, 21, 0.72) 0%, transparent 32%);
 }
 
 .hero-bulbs-layer {
@@ -520,9 +520,9 @@ section[id] {
   position: relative;
   z-index: 1;
   display: grid;
-  grid-template-columns: 1.15fr 0.85fr;
+  grid-template-columns: 1.05fr 0.95fr;
   align-items: center;
-  gap: clamp(1.75rem, 4vw, 3.5rem);
+  gap: clamp(1.75rem, 4vw, 3.25rem);
 }
 
 .hero-content {
@@ -551,7 +551,7 @@ section[id] {
   font-weight: 600;
   padding: 0.36rem 0.82rem;
   border-radius: 999px;
-  background-color: rgba(34, 24, 17, 0.9);
+  background-color: rgba(23, 19, 15, 0.88);
   border: 1px solid var(--border);
   color: var(--text-main);
 }
@@ -623,16 +623,16 @@ section[id] {
 .hero-visual {
   display: flex;
   justify-content: center;
-  padding-top: 0.75rem;
+  padding-top: 0;
   animation: heroIn 0.95s 0.12s var(--ease-slow) both;
 }
 
 .hero-showcase-frame {
   position: relative;
   width: 100%;
-  max-width: 380px;
+  max-width: 440px;
   border-radius: var(--radius-lg);
-  border: 1.5px solid rgba(244, 182, 63, 0.45);
+  border: 1.5px solid rgba(244, 182, 63, 0.48);
   background-color: var(--bg-card);
   box-shadow: 0 28px 60px rgba(0, 0, 0, 0.62);
 }
@@ -669,16 +669,22 @@ section[id] {
 
 .hero-img-box {
   width: 100%;
-  aspect-ratio: 4 / 5;
+  aspect-ratio: 1 / 1;
   overflow: hidden;
-  border-radius: var(--radius-lg);
+  border-radius: calc(var(--radius-lg) - 2px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .showcase-img {
-  width: 100%;
-  height: 100%;
+  width: 118%;
+  height: 118%;
+  max-width: none;
+  flex-shrink: 0;
   object-fit: cover;
-  object-position: center;
+  object-position: center 58%;
+  transform-origin: center 58%;
 }
 
 .steamed-seal {
@@ -730,7 +736,7 @@ section[id] {
    ========================================================= */
 .marquee-strip {
   overflow: hidden;
-  background-color: #1b130e;
+  background-color: rgba(13, 19, 25, 0.92);
   border-block: 1px solid var(--border);
   padding-block: 0.75rem;
 }
@@ -764,9 +770,7 @@ section[id] {
    About Us — Centered Vertical Golden Timeline
    ========================================================= */
 .himalayan-section {
-  background:
-    radial-gradient(circle at 50% 18%, rgba(244, 182, 63, 0.09), transparent 58%),
-    radial-gradient(ellipse at 50% 90%, rgba(244, 182, 63, 0.04), transparent 65%);
+  background: radial-gradient(circle at 50% 18%, rgba(244, 182, 63, 0.08), transparent 60%);
 }
 
 .timeline-centered {
@@ -801,7 +805,8 @@ section[id] {
 
 .timeline-card {
   position: relative;
-  background: linear-gradient(180deg, rgba(35, 25, 18, 0.96), rgba(24, 17, 12, 0.96));
+  background: linear-gradient(180deg, rgba(28, 22, 17, 0.88), rgba(20, 16, 13, 0.90));
+  backdrop-filter: blur(6px);
   border: 1px solid var(--border);
   border-radius: var(--radius-md);
   padding: 1.45rem 1.65rem;
@@ -874,7 +879,8 @@ section[id] {
   grid-template-columns: auto 1fr;
   align-items: center;
   gap: clamp(1.4rem, 3.5vw, 2.75rem);
-  background: linear-gradient(135deg, #251a12 0%, #19120d 100%);
+  background: linear-gradient(135deg, rgba(31, 24, 18, 0.88) 0%, rgba(20, 16, 13, 0.90) 100%);
+  backdrop-filter: blur(6px);
   border: 1px solid rgba(244, 182, 63, 0.38);
   border-radius: var(--radius-lg);
   padding: clamp(1.5rem, 3.5vw, 2.25rem);
@@ -927,7 +933,8 @@ section[id] {
 .menu-box {
   max-width: 780px;
   margin-inline: auto;
-  background: linear-gradient(180deg, #231912 0%, #17100b 100%);
+  background: linear-gradient(180deg, rgba(30, 23, 18, 0.90) 0%, rgba(19, 15, 12, 0.92) 100%);
+  backdrop-filter: blur(6px);
   border: 1px solid rgba(244, 182, 63, 0.45);
   border-radius: var(--radius-lg);
   overflow: hidden;
@@ -1146,7 +1153,8 @@ section[id] {
 }
 
 .outlet-card {
-  background-color: var(--bg-card);
+  background-color: rgba(29, 22, 17, 0.88);
+  backdrop-filter: blur(6px);
   border: 1px solid var(--border);
   border-radius: var(--radius-md);
   padding: 1.25rem 1.35rem;
@@ -1204,7 +1212,8 @@ section[id] {
 }
 
 .hours-card {
-  background-color: #241911;
+  background-color: rgba(31, 23, 17, 0.90);
+  backdrop-filter: blur(6px);
   border: 1px solid var(--border);
   border-radius: var(--radius-md);
   padding: 1.45rem;
@@ -1279,7 +1288,8 @@ section[id] {
 .franchise-box {
   max-width: 900px;
   margin-inline: auto;
-  background: linear-gradient(180deg, #231912 0%, #17100b 100%);
+  background: linear-gradient(180deg, rgba(30, 23, 18, 0.90) 0%, rgba(19, 15, 12, 0.92) 100%);
+  backdrop-filter: blur(6px);
   border: 1px solid rgba(244, 182, 63, 0.42);
   border-radius: var(--radius-lg);
   overflow: hidden;
@@ -1481,8 +1491,13 @@ section[id] {
    Footer
    ========================================================= */
 .site-footer {
-  background-color: #0d0907;
+  background-color: rgba(9, 13, 18, 0.88);
   border-top: 1px solid var(--border);
+}
+
+.site-footer .brand-logo {
+  width: 70px;
+  height: 70px;
 }
 
 .prayer-flags-footer {
@@ -1528,7 +1543,7 @@ section[id] {
 
 .footer-bottom {
   padding-block: 1.1rem;
-  border-top: 1px solid #261b12;
+  border-top: 1px solid #232c35;
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
@@ -1597,7 +1612,7 @@ html.has-js .pop-card.is-visible {
 
 @media (max-width: 860px) {
   section[id] {
-    scroll-margin-top: 138px;
+    scroll-margin-top: 152px;
   }
 
   .header-inner {
@@ -1606,6 +1621,11 @@ html.has-js .pop-card.is-visible {
     gap: 0.45rem 1rem;
     padding-block: 0.55rem;
     min-height: auto;
+  }
+
+  .brand-logo {
+    width: 52px;
+    height: 52px;
   }
 
   .nav-toggle {
@@ -1645,6 +1665,10 @@ html.has-js .pop-card.is-visible {
   .featured-card,
   .footer-grid {
     grid-template-columns: 1fr;
+  }
+
+  .hero-showcase-frame {
+    max-width: 390px;
   }
 
   .featured-card {
