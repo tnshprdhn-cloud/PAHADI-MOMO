@@ -49,21 +49,45 @@
 html {
   scroll-behavior: smooth;
   overflow-x: clip;
+  background-color: var(--bg-primary);
 }
 
 body {
   margin: 0;
-  background:
-    radial-gradient(circle at 14% 10%, rgba(244, 182, 63, 0.08), transparent 38%),
-    radial-gradient(circle at 86% 36%, rgba(201, 59, 50, 0.06), transparent 40%),
-    radial-gradient(circle at 50% 76%, rgba(244, 182, 63, 0.07), transparent 46%),
-    var(--bg-primary);
+  background: transparent;
   color: var(--text-main);
   font-family: var(--font-sans);
   font-size: 16px;
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;
   overflow-x: clip;
+}
+
+/* Fixed Pahadi Himalayan Hills, Deodar Pines & Evening Mist Backdrop */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background-color: var(--bg-primary);
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 420' preserveAspectRatio='none'%3E%3Cpath fill='%23241912' fill-opacity='0.58' d='M0,240 L110,165 L210,205 L340,105 L470,185 L620,85 L760,170 L910,75 L1060,165 L1210,110 L1340,175 L1440,140 L1440,420 L0,420 Z'/%3E%3Cpath fill='%231b130e' fill-opacity='0.88' d='M0,285 L160,210 L290,255 L450,175 L610,245 L790,160 L960,235 L1140,180 L1310,240 L1440,205 L1440,420 L0,420 Z'/%3E%3Cg fill='%23140e0a' fill-opacity='0.96'%3E%3Cpath d='M30,340 L45,275 L60,340 Z M26,355 L45,305 L64,355 Z M68,338 L88,248 L108,338 Z M63,355 L88,285 L113,355 Z M115,345 L132,282 L149,345 Z M156,352 L170,304 L184,352 Z M1255,348 L1270,295 L1285,348 Z M1292,342 L1312,262 L1332,342 Z M1287,358 L1312,292 L1337,358 Z M1344,338 L1365,244 L1386,338 Z M1339,356 L1365,282 L1391,356 Z M1396,348 L1412,286 L1428,348 Z'/%3E%3C/g%3E%3Cpath fill='%23100b08' fill-opacity='0.98' d='M0,350 Q260,315 540,345 T1080,332 T1440,348 L1440,420 L0,420 Z'/%3E%3C/svg%3E"),
+    linear-gradient(180deg, transparent 52%, rgba(244, 182, 63, 0.045) 75%, rgba(18, 13, 10, 0.25) 100%),
+    radial-gradient(circle at 14% 10%, rgba(244, 182, 63, 0.09), transparent 38%),
+    radial-gradient(circle at 82% 12%, rgba(46, 107, 176, 0.06), transparent 36%),
+    radial-gradient(circle at 86% 36%, rgba(201, 59, 50, 0.065), transparent 40%),
+    radial-gradient(circle at 18% 82%, rgba(45, 122, 77, 0.055), transparent 42%),
+    radial-gradient(circle at 50% 76%, rgba(244, 182, 63, 0.08), transparent 48%);
+  background-repeat: no-repeat;
+  background-position: bottom center, center, center, center, center, center, center;
+  background-size: 100% clamp(250px, 38vh, 410px), cover, cover, cover, cover, cover, cover;
+}
+
+main,
+.site-footer {
+  position: relative;
+  z-index: 1;
 }
 
 img {
@@ -106,7 +130,7 @@ section[id] {
 }
 
 .section-alt {
-  background: linear-gradient(180deg, rgba(31, 22, 15, 0.72), rgba(20, 14, 10, 0.88));
+  background: linear-gradient(180deg, rgba(28, 20, 14, 0.56), rgba(18, 13, 10, 0.72));
   border-block: 1px solid rgba(244, 182, 63, 0.14);
 }
 
@@ -430,8 +454,8 @@ section[id] {
   background:
     radial-gradient(circle at 75% 32%, rgba(244, 182, 63, 0.18), transparent 52%),
     radial-gradient(circle at 22% 18%, rgba(244, 182, 63, 0.12), transparent 45%),
-    linear-gradient(95deg, rgba(18, 13, 10, 0.95) 0%, rgba(18, 13, 10, 0.84) 52%, rgba(18, 13, 10, 0.65) 100%),
-    linear-gradient(to top, var(--bg-primary) 0%, transparent 25%);
+    linear-gradient(95deg, rgba(18, 13, 10, 0.92) 0%, rgba(18, 13, 10, 0.80) 52%, rgba(18, 13, 10, 0.60) 100%),
+    linear-gradient(to top, rgba(18, 13, 10, 0.82) 0%, transparent 28%);
 }
 
 .hero-bulbs-layer {
@@ -740,7 +764,9 @@ section[id] {
    About Us — Centered Vertical Golden Timeline
    ========================================================= */
 .himalayan-section {
-  background: radial-gradient(circle at 50% 18%, rgba(244, 182, 63, 0.08), transparent 60%);
+  background:
+    radial-gradient(circle at 50% 18%, rgba(244, 182, 63, 0.09), transparent 58%),
+    radial-gradient(ellipse at 50% 90%, rgba(244, 182, 63, 0.04), transparent 65%);
 }
 
 .timeline-centered {
